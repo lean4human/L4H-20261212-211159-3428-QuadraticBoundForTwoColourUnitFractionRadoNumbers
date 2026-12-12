@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-211159-3428-QuadraticBoundForTwoColourUnitFractionRadoNumbers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each integer $k\\ge 2$, let $U_k$ be the unit-fraction equation\n\n$$\nU_k\\colon\\qquad \\sum_{i=1}^{k}\\frac{1}{x_i}=\\frac{1}{x_{k+1}}.\n$$\n\nLet $f_2(U_k)$ be the least positive integer $n$ such that every two-colouring of $\\{1,\\ldots,n\\}$ contains a monochromatic solution to $U_k$.\n\nDo there exist a constant $C>0$ and an integer $k_0\\ge 2$ such that\n\n$$\nf_2(U_k)\\le Ck^2 \\qquad\\text{for every integer } k\\ge k_0?\n$$\n\nGaiser and Zavhorodko pose this question after citing Gaiser's cubic upper bound for all $k\\ge 2$ and the lower bound $3k^2$ for all $k\\ge 3$ due to Gaiser and Ramezanpour. They also record equality with that lower bound when $k=3\\cdot 2^m$ for a positive integer $m$. An affirmative answer would determine the order of growth.",
+          "title": "An eventual quadratic upper bound for two-colour unit-fraction Rado numbers",
+          "value": "A positive answer would establish quadratic growth, matching the known lower bound in order for all sufficiently large numbers of summands."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 2$，用 $U_k$ 表示单位分数方程\n\n$$\nU_k\\colon\\qquad \\sum_{i=1}^{k}\\frac{1}{x_i}=\\frac{1}{x_{k+1}}.\n$$\n\n令 $f_2(U_k)$ 为使 $\\{1,\\ldots,n\\}$ 的任意两色染色都含有 $U_k$ 单色解的最小正整数 $n$。\n\n是否存在常数 $C>0$ 和整数 $k_0\\ge 2$，使下式对每个整数 $k\\ge k_0$ 都成立？\n\n$$\n\\forall k\\ge k_0,\\qquad f_2(U_k)\\le Ck^2.\n$$\n\nGaiser 与 Zavhorodko 在提出这个问题前，列出了 Gaiser 对所有 $k\\ge 2$ 给出的三次上界，以及 Gaiser 与 Ramezanpour 对所有 $k\\ge 3$ 给出的下界 $3k^2$。他们还指出，当 $k=3\\cdot 2^m$ 且 $m$ 为正整数时达到该下界。肯定答案将确定增长阶。",
+          "title": "单位分数方程的两色拉多数是否有最终二次上界",
+          "value": "肯定答案将确定两色拉多数的二次增长阶，使充分大项数时的上界在数量级上达到已知下界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Collier Gaiser",
+          "Mykyta Zavhorodko"
+        ],
+        "locator": "Section One, page two, last sentence of the opening paragraph. 第一节，第 2 页开头一段的末句。",
+        "path": "README.md",
+        "prior_credit": "The introductory paragraph credits Lefmann and, independently, Brown and Rödl for existence results. It credits Collier Gaiser for the cubic upper bound and Collier Gaiser and M. Ramezanpour for the quadratic lower bound and the family attaining it.",
+        "revision": "5c00e2a506394e2eca8df08fd380e2aaecf2278c",
+        "sha256": "d974e749b0f2ed9325ae64de17980d8bcbbe16433e27ff0e3bd7e4ee98a4aaed"
+      },
+      "state": "preparing",
+      "target_digest": "16aef8abc90d13e1dc8dbfe784a02d3a9b982a05be7e0e41ab157b7d2dee3f8f"
+    }
+  }
 }
