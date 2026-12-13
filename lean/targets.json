@@ -24,6 +24,30 @@
           "value": "肯定答案将确定两色拉多数的二次增长阶，使充分大项数时的上界在数量级上达到已知下界。"
         }
       },
+      "review": {
+        "boundary_cases": "The threshold arity itself is included, along with both interval endpoints. The witnesses may have repeated denominators subject to the reciprocal equality. The arity of two is included when the chosen threshold is two, and arities below the threshold fall outside the eventual assertion.",
+        "correspondence": {
+          "conclusion": "Every colouring of the interval up to the constant times the square of the arity admits a tuple of left denominators and a right denominator, all of one colour, satisfying the reciprocal equation.",
+          "correspondence": "Round any positive real constant up to a positive integer. A colouring on the resulting larger interval restricts to the least forcing interval. In the other direction, the least forcing endpoint is at most any endpoint at which all colourings have a solution.",
+          "definitions": "Page one defines the reciprocal equation, permits repetitions, and defines the two-colour number as the least positive forcing endpoint. The target uses the subtype of positive integers at most the endpoint, Boolean colours, and an equality in the rationals.",
+          "hypotheses": "The positive constant and the threshold are selected before the arity and colouring. Every arity at or above the threshold is included, and the threshold is at least two.",
+          "reviewer": "site-review-copex-VfW0LaPMb3_vgYtKudXfUwIK1SrT8zDRsmlX8",
+          "scope": "This is the diagonal question asked by Gaiser and Zavhorodko in the introduction. The separate questions in the concluding section concern off-diagonal numbers for a pair of different equations. The introductory bounds and equality family provide background for the question.",
+          "source_statement": "The last sentence of the opening paragraph on page two asks if the two-colour Rado number of the unit-fraction equation has a quadratic upper bound for all sufficiently large numbers of summands."
+        },
+        "dependencies": "The threshold definition is on page one. Its existence for the diagonal two-colour number follows by taking both equations equal in Corollary Two dot Three on page three. The translation of the bound uses arithmetic rounding, restriction of colourings, and minimality of the threshold.",
+        "domains": "The arity and threshold are natural numbers at least two. All denominators are positive natural numbers in the same closed interval. A Boolean-valued function models every colouring into two available colours, including constant colourings. The equality is between rational numbers.",
+        "evidence": {
+          "audit_sha256": "01fb9651bec1b2d1067be5822ad40c627558890a39dd8736daf0b774e55ed183",
+          "owner_pull_request": 1,
+          "proposal_sha256": "06a491e34e2ff97ed91efba05834074faa6c569b403c2724ff3ddf9225d1e953"
+        },
+        "nonvacuity": "The quantified interval is nonempty since the constant is positive and the arity is at least two. Constant colourings exist, and the universal colouring condition requires a solution for each colouring.",
+        "preparer": "site-publication-5c00e2a506394e2eca8df08fd380e2aaecf2278c",
+        "reviewer": "site-review-copex-VfW0LaPMb3_vgYtKudXfUwIK1SrT8zDRsmlX8",
+        "source_sha256": "d974e749b0f2ed9325ae64de17980d8bcbbe16433e27ff0e3bd7e4ee98a4aaed",
+        "target_digest": "16aef8abc90d13e1dc8dbfe784a02d3a9b982a05be7e0e41ab157b7d2dee3f8f"
+      },
       "source": {
         "authors": [
           "Collier Gaiser",
@@ -35,7 +59,7 @@
         "revision": "5c00e2a506394e2eca8df08fd380e2aaecf2278c",
         "sha256": "d974e749b0f2ed9325ae64de17980d8bcbbe16433e27ff0e3bd7e4ee98a4aaed"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "16aef8abc90d13e1dc8dbfe784a02d3a9b982a05be7e0e41ab157b7d2dee3f8f"
     }
   }

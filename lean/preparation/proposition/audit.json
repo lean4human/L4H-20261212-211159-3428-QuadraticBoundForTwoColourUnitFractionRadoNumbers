@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The condition cutoff ≤ k includes equality and permits the threshold value two.",
+      "clause": "eventual-quadratic-bound",
+      "conclusion": "The required upper bound is non-strict and applies to every arity from the threshold onward.",
+      "definitions": "The endpoint is the product of the constant and the square of the same arity as the reciprocal equation.",
+      "dependencies": "Rounding a positive real witness up preserves the upper-bound inequality and gives an admissible natural witness.",
+      "hypotheses": "The proposed constant is strictly positive, and the threshold is an integer at least two.",
+      "nonvacuity": "For any allowed threshold, the threshold itself is among the infinitely many eligible arities.",
+      "quantifiers": "One positive constant and one threshold precede the universal arity and every subsequent choice of colouring.",
+      "scope_and_credit": "Gaiser and Zavhorodko ask this eventual diagonal question on page two. The known equality family gives examples within the background bounds.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "One and the endpoint are permitted values. Zero is excluded by the lower bound.",
+      "clause": "positive-interval",
+      "conclusion": "Both sides of the reciprocal equality use denominators from the same finite closed interval.",
+      "definitions": "The subtype contains exactly the natural numbers at least one and at most the endpoint.",
+      "dependencies": "The interval definition follows the notation for positive integers and closed integer intervals on page one.",
+      "hypotheses": "The positive lower endpoint is part of the interval definition and applies to each denominator.",
+      "nonvacuity": "An admissible constant and arity give an endpoint of at least four, so the interval contains positive values.",
+      "quantifiers": "The same interval supplies the domain of the colouring and the values of every witness coordinate.",
+      "scope_and_credit": "The domain follows the original authors’ convention for the two-colour Rado number and its solution coordinates.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The paper indexes the summands from one to k. Lean uses a type with k indices and supplies the final coordinate separately.",
+      "clause": "unit-fraction-equation",
+      "conclusion": "The equality adds all k reciprocal terms on the left and equates that sum to the one reciprocal on the right.",
+      "definitions": "A function on Fin k gives exactly k left denominators. The rational finite sum equals the reciprocal of the separate right denominator.",
+      "dependencies": "The equation is given on page one. Natural values are cast to the rationals before division, which gives exact reciprocals.",
+      "hypotheses": "The positive interval type excludes zero denominators, and the function is allowed to take the same value at several indices.",
+      "nonvacuity": "With the left denominators all equal to the arity and the right denominator equal to one, the reciprocal equality is attainable inside the allowed interval.",
+      "quantifiers": "For each eligible arity and colouring, the witnesses give one value per summation index and one right-hand value.",
+      "scope_and_credit": "This clause formalizes the original unit-fraction equation in both colours. A solution of either colour satisfies the same equality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Constant colourings belong to the universal domain, and repeated denominators belong to the witness domain.",
+      "clause": "monochromatic-forcing",
+      "conclusion": "The witness satisfies the colour equalities and the reciprocal equation simultaneously.",
+      "definitions": "Every left entry has the same Boolean colour as the right entry, which makes the whole tuple monochromatic.",
+      "dependencies": "The definition of a monochromatic solution on page one asks for one colour shared by all coordinates.",
+      "hypotheses": "The colour function is arbitrary and all coordinates are in its domain through their interval types.",
+      "nonvacuity": "There are Boolean-valued functions on the interval, including the two constant functions.",
+      "quantifiers": "Every colouring is quantified before the existence of the tuple and the right denominator, whose values may depend on that colouring.",
+      "scope_and_credit": "The authors’ diagonal two-colour question permits either colour because the equation is the same in each.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The restriction argument applies when the two endpoints coincide and when the proposed endpoint is larger.",
+      "clause": "least-threshold-and-equivalence",
+      "conclusion": "Forcing at the proposed endpoint yields the bound by minimality. If the bound holds, restriction to the minimum forcing interval yields a solution at the proposed endpoint.",
+      "definitions": "The Rado number is the minimum endpoint with the forcing property. The target expands forcing at the proposed bound directly.",
+      "dependencies": "The equivalence uses the definition on page one, Corollary Two dot Three on page three, and monotonicity under interval inclusion.",
+      "hypotheses": "Existence follows from the diagonal instance of Corollary Two dot Three. Positivity of the constant and arity ensures a positive tested endpoint.",
+      "nonvacuity": "The existence theorem supplies a finite minimum for each arity under discussion, so the bound concerns an actual positive number at each arity.",
+      "quantifiers": "For every eligible arity, the least forcing threshold is taken over positive endpoints and is defined by a property of all colourings.",
+      "scope_and_credit": "The correspondence covers the whole eventual assertion of the two authors. The existence theorem gives a threshold for each arity, with no quantitative conclusion about its quadratic growth.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "06a491e34e2ff97ed91efba05834074faa6c569b403c2724ff3ddf9225d1e953",
+  "repository": "lean4human/L4H-20261212-211159-3428-QuadraticBoundForTwoColourUnitFractionRadoNumbers",
+  "reviewer_operation": "site-review-copex-VfW0LaPMb3_vgYtKudXfUwIK1SrT8zDRsmlX8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page one gives the positive interval, the unit-fraction equation with repetitions, the colouring convention and the least forcing threshold. The last sentence of the first paragraph on page two asks for one quadratic upper bound that works at all sufficiently large arities. The clauses cover the complete quantifier order, domain, equation, monochromatic condition and the equivalence between a bound on the minimum and forcing at the proposed endpoint. The diagonal case of the existence result on page three justifies using the minimum at each arity.",
+  "source_digest": "d974e749b0f2ed9325ae64de17980d8bcbbe16433e27ff0e3bd7e4ee98a4aaed",
+  "target_id": "proposition"
+}
