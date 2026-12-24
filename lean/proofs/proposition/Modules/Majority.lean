@@ -46,11 +46,13 @@ theorem localBan (h : Avoid c N k) (hk : 4 ≤ k) {t : ℕ} (ht : 0 < t)
   exact H
 
 def Rich (c : ℕ → Bool) (v : Bool) (t : ℕ) : Prop :=
-  Dense v (c (3*t)) (c (6*t)) (c (12*t)) (c (24*t))
+  Dense v (c (3*t)) (c (6*t)) (c (12*t)) (c (24*t)) (c (4*t)) (c (8*t)) (c (2*t))
 
 theorem rich (h : Avoid c N k) (hk : 4 ≤ k) {t : ℕ} (ht : 0 < t)
     (lim : 24*t*k ≤ N) : ∃ v, Rich c v t := by
   have H := force (c (2*t)) (c (3*t)) (c (4*t)) (c (6*t)) (c (8*t)) (c (12*t)) (c (24*t))
+    (localBan h hk ht lim 4 24 6 2 2 1 (by decide) rfl rfl)
+    (localBan h hk ht lim 8 24 12 6 1 1 (by decide) rfl rfl)
     (localBan h hk ht lim 2 3 6 4 1 2 (by decide) rfl rfl)
     (localBan h hk ht lim 3 4 12 6 1 1 (by decide) rfl rfl)
     (localBan h hk ht lim 3 4 12 8 1 2 (by decide) rfl rfl)
@@ -67,15 +69,4 @@ theorem propagate {v w : Bool} {t : ℕ} (a : Rich c v t) (b : Rich c w (2*t)) :
     show 12*2=24 by rfl] at b
   grind
 
-theorem triple {v : Bool} {t : ℕ} (a : Rich c v 1) (b : Rich c v t)
-    (d : Rich c v (2*t)) :
-    ∃ y : ℕ, 0 < y ∧ y ≤ 24 ∧ c y = v ∧ c (y*t) = v ∧ c (y*(2*t)) = v := by
-  unfold Rich Dense at a b d
-  simp only [mul_one] at a
-  by_contra! h
-  have h1 := h 24 (by decide) (by decide)
-  have h2 := h 12 (by decide) (by decide)
-  have h3 := h 6 (by decide) (by decide)
-  have h4 := h 3 (by decide) (by decide)
-  grind
 end UnitRado
